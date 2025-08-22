@@ -62,7 +62,7 @@ function gerarCPF() {
 
 let linhas = "";
 
-for (let i = 0; i <= 1000000; i++) {
+for (let i = 0; i < 1000000; i++) {
   linhas += `INSERT INTO t_clientes (id, documento, nome) VALUES (${i}, '${gerarCPF()}', '${nomes[pegarItensAleatorios(nomes)]} ${sobrenomes[pegarItensAleatorios(sobrenomes)]}');\n`;
 }
 
